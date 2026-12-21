@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MD//Wedding//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:md-20270717-1000@wedding.local
+DTSTAMP:20261220T100000Z
+DTSTART:20270717T070000Z
+DTEND:20270717T190000Z
+SUMMARY:Свадьба Максима и Дарьи
+LOCATION:Санкт-Петербург\, ул. Верности\, 4
+DESCRIPTION:10:00 — сбор у ЗАГСа
+  Калининского района
+ \n12:30 — прогулка на кораблике
+ \n16:00 — начало банкета
+ \n22:00 — завершение праздника
+END:VEVENT
+END:VCALENDAR
